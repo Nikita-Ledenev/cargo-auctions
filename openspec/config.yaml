@@ -1,0 +1,17 @@
+schema: spec-driven
+
+context: |
+  SPA для работы с грузовыми аукционами по OpenAPI-схеме (openapi.auctions.v0.json — источник правды).
+  Стек: React 19, TypeScript, Vite, TanStack Router (code-based, search params через Zod),
+  TanStack Query, React Hook Form + Zod, MSW 2 (стейтфул-моки), Zustand для точечного UI-state.
+  Архитектура: Feature-Sliced Design (app / pages / features / entities / shared, слой widgets не используется).
+  Файлы React-компонентов именуются с суффиксом *.component.tsx.
+  Комментарии в коде не пишем. Тесты — Vitest, только чистая логика (парсинг search params,
+  request builder, мапперы, схемы валидации).
+  Общение с автором проекта — на русском.
+
+rules:
+  proposal:
+    - Всегда включать секцию "Non-goals"
+  tasks:
+    - Задачи группировать по вертикальным срезам, чтобы их можно было выполнять последовательно
