@@ -1,0 +1,16 @@
+.card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.title {
+  font-size: 17px;
+}
+
+.current {
+  font-size: 14px;
+  color: var(--color-muted);
+}

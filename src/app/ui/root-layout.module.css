@@ -1,0 +1,41 @@
+.header {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header .container {
+  height: 56px;
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.logo:hover {
+  text-decoration: none;
+  color: var(--color-accent);
+}
+
+.user {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.main {
+  display: block;
+  padding: 20px 16px 48px;
+  flex: 1;
+  width: 100%;
+}

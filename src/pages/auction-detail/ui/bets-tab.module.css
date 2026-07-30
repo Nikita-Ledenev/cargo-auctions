@@ -1,0 +1,97 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.summary {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.skeletons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 640px;
+}
+
+.table th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--color-muted);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.mineRow {
+  background: var(--color-accent-soft);
+}
+
+.canceledRow {
+  opacity: 0.65;
+}
+
+.canceledRow .carrier,
+.canceledRow td {
+  text-decoration-color: var(--color-muted);
+}
+
+.placeCell {
+  font-weight: 600;
+}
+
+.carrier {
+  display: block;
+  font-weight: 500;
+}
+
+.carrierMeta {
+  display: block;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.cancelReason {
+  display: block;
+  color: var(--color-danger);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.priceColumn {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.dateCell {
+  white-space: nowrap;
+  color: var(--color-muted);
+}
+
+.badgesCell {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
